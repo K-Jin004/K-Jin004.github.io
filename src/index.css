@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.625rem;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, "Noto Sans SC", "PingFang SC", "Microsoft YaHei", monospace;
+  background:
+    radial-gradient(circle at 16% 18%, rgba(39, 102, 141, 0.28), transparent 27rem),
+    radial-gradient(circle at 78% 22%, rgba(17, 180, 217, 0.16), transparent 28rem),
+    radial-gradient(circle at 56% 76%, rgba(219, 144, 85, 0.2), transparent 24rem),
+    linear-gradient(135deg, #071426 0%, #0f1e2f 42%, #15304f 100%);
+  color: #f6ead4;
+}
+
+body::before {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  content: "";
+  background:
+    linear-gradient(120deg, rgba(39, 102, 141, 0.12), transparent 34%),
+    linear-gradient(30deg, rgba(219, 144, 85, 0.08), transparent 58%);
+  opacity: 0.9;
+}
+
+::selection {
+  color: #0f1e2f;
+  background: #db9055;
+}
+
+.glass {
+  border: 1px solid rgba(243, 221, 182, 0.18);
+  background: rgba(15, 30, 47, 0.7);
+  backdrop-filter: blur(16px) saturate(115%);
+}
+
+.palette-card {
+  background:
+    linear-gradient(180deg, rgba(15, 30, 47, 0.02), rgba(15, 30, 47, 0.2)),
+    url("/palette-4.webp");
+  background-position: center;
+  background-size: cover;
+}
+
+.palette-card::before {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  content: "";
+  background:
+    linear-gradient(180deg, rgba(243, 221, 182, 0.02), rgba(15, 30, 47, 0.28)),
+    radial-gradient(circle at 54% 54%, transparent 0 9rem, rgba(15, 30, 47, 0.12) 18rem);
+}
+
+.life-image {
+  background:
+    linear-gradient(180deg, rgba(15, 30, 47, 0.04), rgba(15, 30, 47, 0.48)),
+    url("/palette-4.webp");
+  background-position: center;
+  background-size: cover;
+}
+
+.focus-ring {
+  @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream;
+}
+
+.page-section {
+  scroll-margin-top: 4.625rem;
+}
